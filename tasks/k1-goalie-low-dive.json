@@ -1,0 +1,22 @@
+{
+  "robot": "booster-k1",
+  "fps": 50,
+  "root_height": 0.58,
+  "root_scale": [
+    0.47,
+    0.36,
+    0.49
+  ],
+  "time_stretch": 1.45,
+  "settle_tail": true,
+  "mirror": true,
+  "visibility": 0.55,
+  "consumer": "mjlab-research",
+  "fixture": {
+    "input": "~/robot_motion_reference/source/N11E.3d",
+    "source_kind": "body25",
+    "source_fps": 120,
+    "expected_frames": 87
+  },
+  "landing_review": "must verify stable side support; current fixture is not approved for training"
+}

@@ -1,0 +1,8 @@
+{
+  "robots": {
+    "booster-k1": "profiles/booster-k1.json"
+  },
+  "tasks": {
+    "k1-goalie-low-dive": "tasks/k1-goalie-low-dive.json"
+  }
+}
